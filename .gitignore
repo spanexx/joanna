@@ -1,15 +1,19 @@
 # ============================================================
-#  Only the built site in /docs is committed — that is what GitHub
-#  Pages serves. Everything else (source, deps, tooling) is ignored.
+#  Committed: built site in /docs (served by GitHub Pages) and
+#  the Angular source in /web. Deps and build output stay local.
 # ============================================================
 
-# --- ignore everything, then whitelist only /docs ---
+# --- ignore everything, then whitelist /docs and /web ---
 *
 !.gitignore
 !README.md
+!package.json
+!package-lock.json
 !docs/
 # git does not descend into an excluded directory, so re-include it first
 !docs/**
+!web/
+!web/**
 
 # docs/ contents: only the deployable output
 !docs/index.html

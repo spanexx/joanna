@@ -1,0 +1,3 @@
+/* Home page has no page-scoped styles — everything is Tailwind utilities
+   plus the shared tokens in src/styles.scss. Kept as an explicit empty file
+   so the component's styleUrl resolves and stays a place for future rules. */

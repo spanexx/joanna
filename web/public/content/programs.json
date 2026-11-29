@@ -1,0 +1,86 @@
+[
+  {
+    "slug": "odpornosc-i-swiadoma-skutecznosc",
+    "n": "01",
+    "title": "Odporność i świadoma skuteczność",
+    "card": "Budowanie odporności psychicznej liderów i menedżerów pracujących pod presją i w niepewności — z wykorzystaniem narzędzia MTQ48 i pracy coachingowej.",
+    "icon": "clock",
+    "featured": true,
+    "tagline": "Liderzy, którzy pod presją tracą energię na wszystko naraz, potrzebują nie więcej zadań, tylko innego sposobu decydowania.",
+    "intro": "Program łączy diagnozę preferencji poznawczych narzędziem MTQ48 z pracą coachingową. Uczestnicy widzą, których decyzji nie podejmują świadomie — i co z tym zrobić, zanim zespół poniesie tego cenę.",
+    "includes": [
+      "Diagnoza MTQ48 — indywidualny profil preferencji poznawczych i jego konsekwencje w decyzjach",
+      "Praca coachingowa 1:1 nad reakcją na presję, priorytetyzacją i komunikacją trudnych decyzji",
+      "Mapowanie sytuacji, w których dziś decyzje podejmowane są „na autopilocie”",
+      "Opracowanie indywidualnego planu działań na 6–8 tygodni po programie"
+    ],
+    "outcome": "Liderzy podejmują świadome decyzje pod presją i mają konkretny plan, co zmienić w sposobie pracy — zamiast polegać na wdrożeniu, które działa przez tydzień.",
+    "forWho": [
+      "Menedżerowie i liderzy zespołów pracujących pod stałą presją czasu i niepewności",
+      "Osoby, które przejmują nową rolę i czują, że „nie wyrabiają\"",
+      "Kadra kierownicza w okresie restrukturyzacji lub szybkiego wzrostu"
+    ],
+    "formats": [
+      "Warsztat grupowy",
+      "Coaching indywidualny 1:1",
+      "Sesje follow-up"
+    ],
+    "duration": "2 dni warsztatowe + 4 tygodnie coachingu"
+  },
+  {
+    "slug": "lider-w-zmianie",
+    "n": "02",
+    "title": "Lider w zmianie",
+    "card": "Wsparcie liderów obejmujących nową rolę lub prowadzących zespół przez reorganizację — decyzje, odpowiedzialność i komunikacja w warunkach niepewności.",
+    "icon": "sparkles",
+    "featured": false,
+    "tagline": "Nowa rola to nie szkolenie, tylko zupełnie nowa praca. Tymczasem wszystko, co wiedziałaś o prowadzeniu ludzi, nagle nie wystarcza.",
+    "intro": "Program dla liderów w punkcie zwrotnym: pierwsza rola z zarządzaniem, przejęcie zespołu po reorganizacji, powrót po dłuższej przerwie. Pracujemy na konkretnych decyzjach i konkretnych rozmowach, które tę zmianę utrudniają.",
+    "includes": [
+      "Rozpoznanie nawyków przywłaszczonych ze starej roli i ich wpływu na decyzje",
+      "Praca nad komunikacją niepewności — czego mówić, gdy odpowiedzi jeszcze nie ma",
+      "Strukturyzacja odpowiedzialności w zespole, który właśnie się zmienia",
+      "Praktyczne narzędzia do prowadzenia rozmów trudnych i rozwiązywania konfliktów ról"
+    ],
+    "outcome": "Lider prowadzi zmianę bez czekania na pewność — z jasnym podziałem odpowiedzialności i komunikacją, którą zespół przyjmuje.",
+    "forWho": [
+      "Osoby awansowane z ekspertów na kierowników po raz pierwszy",
+      "Liderzy przejmujący zespół po reorganizacji lub po odejściu poprzednika",
+      "Kierownicy wracający do pracy po dłuższej przerwie"
+    ],
+    "formats": [
+      "Warsztat 3-dniowy",
+      "Proces rozwojowy dla zespołu liderów",
+      "Indywidualny coaching"
+    ],
+    "duration": "3 dni + 6 tygodni procesu rozwojowego"
+  },
+  {
+    "slug": "zespol-ktory-potrafi-wspolpracowac",
+    "n": "03",
+    "title": "Zespół, który potrafi współpracować",
+    "card": "Warsztaty i procesy facylitacyjne budujące zaufanie, komunikację i wspólny kierunek zespołu — m.in. z narzędziem Extended DISC.",
+    "icon": "users",
+    "featured": false,
+    "tagline": "Najczęstszy problem zespołu to nie brak kompetencji, lecz brak wspólnego języka. Extended DISC daje go w jeden dzień.",
+    "intro": "Warsztaty facylitowane, w których zespół przestaje zgadywać, jak rozmawiać, i zaczyna robić to świadomie. Narzędzie Extended DISC daje wspólny język dla osób o bardzo różnych stylach — i dla liderów, którzy muszą ten zespół poprowadzić.",
+    "includes": [
+      "Warsztat Extended DISC — wspólny język stylów komunikacji i reakcji na stres",
+      "Facylitacja pracy zespołowej nad realnym, a nie deklarowanym wyzwaniem",
+      "Odtworzenie i wynegocjowanie zasad współpracy zespołu",
+      "Wsparcie lidera zespołu w przeniesieniu ustalenia na codzienną pracę"
+    ],
+    "outcome": "Zespół ma wspólny język komunikacji i własne zasady współpracy, których nie trzeba za każdym razem negocjować od zera.",
+    "forWho": [
+      "Zespoły, które właśnie się złożyły lub przeszły reorganizację",
+      "Zespoły o wysokim obrocie, w którym błędy kosztą najwięcej",
+      "Grupy projektowe bez wspólnego kierunku i podziału odpowiedzialności"
+    ],
+    "formats": [
+      "Warsztat zespołowy",
+      "Proces facylitacyjny",
+      "Sesje dla liderów zespołu"
+    ],
+    "duration": "1–2 dni + spotkania utrzymujące"
+  }
+]

@@ -1,0 +1,71 @@
+@import 'tailwindcss';
+
+/* ============================================================
+   Design tokens — extracted 1:1 from the live joannaobrebska.pl
+   inline styles. Do not change these values; they are the design.
+   ============================================================ */
+@theme {
+  /* Brand palette */
+  --color-plum: #3c2266; /* primary deep purple */
+  --color-plum-deep: #2e1b4d; /* darkest purple (trust bar) */
+  --color-plum-mid: #4a2c7a; /* mid purple (hero gradient end, card 01) */
+  --color-plum-soft: #d9cfeb; /* light lavender text on purple */
+  --color-plum-lav: #c7b8de; /* muted lavender text */
+  --color-plum-body: #4a3d5c; /* body copy on light bg */
+  --color-cream: #fbf8f3; /* page background */
+  --color-sand: #efe7da; /* light text on purple */
+  --color-terracotta: #c4471f; /* accent orange-red */
+  --color-terracotta-dark: #8f350f;
+  --color-peach: #e8a986; /* accent light (italic headline, borders) */
+  --color-white: #ffffff;
+
+  /* Type */
+  --font-display: 'Fraunces', Georgia, serif;
+  --font-body: 'Work Sans', system-ui, sans-serif;
+
+  /* Layout */
+  --spacing-gutter: 80px;
+}
+
+/* ============================================================
+   Sticky header geometry.
+   --header-h is the single source of truth for the header's height.
+   The drawer (max-height) and the anchor scroll-margin (scroll-mt)
+   both derive from it, so they can never drift apart.
+   90px = 46px logo + 2x22px vertical padding, measured on mobile.
+   ============================================================ */
+:root {
+  --header-h: 90px;
+  /* Anchor targets must clear the sticky bar or the section title hides
+     behind it when you jump to an anchor. */
+  --anchor-offset: calc(var(--header-h) + 16px);
+}
+
+/* Live-site reset parity */
+@layer base {
+  html {
+    scroll-behavior: smooth;
+    -webkit-text-size-adjust: 100%;
+  }
+  body {
+    font-family: var(--font-body);
+    background: var(--color-cream);
+    color: var(--color-plum);
+    -webkit-font-smoothing: antialiased;
+    text-rendering: optimizeLegibility;
+  }
+  h1,
+  h2,
+  h3 {
+    font-family: var(--font-display);
+    margin: 0;
+    letter-spacing: -0.01em;
+  }
+  /* The live site's Elementor kit forces every link into the display face
+       (.elementor-kit-70 a { font-family: Fraunces; font-weight: 500 }).
+       Reproduced deliberately so the rebuild matches the original. */
+  a {
+    font-family: var(--font-display);
+    font-weight: 500;
+  }
+}

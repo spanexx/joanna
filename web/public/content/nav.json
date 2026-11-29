@@ -1,0 +1,22 @@
+[
+  {
+    "href": "/",
+    "fragment": "oferta",
+    "label": "Oferta"
+  },
+  {
+    "href": "/",
+    "fragment": "o-mnie",
+    "label": "O mnie"
+  },
+  {
+    "href": "/",
+    "fragment": "realizacje",
+    "label": "Realizacje"
+  },
+  {
+    "href": "/",
+    "fragment": "kontakt",
+    "label": "Kontakt"
+  }
+]

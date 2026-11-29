@@ -1,0 +1,26 @@
+[
+  {
+    "title": "Rozwój kadry Trenerów Wewnętrznych",
+    "body": "Zaprojektowanie struktury, ścieżki rozwoju i systemu superwizji dla kadry trenerów wewnętrznych w całej organizacji.",
+    "metric": "40 trenerów wewnętrznych · 4 kwartały",
+    "isSample": true
+  },
+  {
+    "title": "Rozwój Kluczowych Kompetencji Menedżerskich",
+    "body": "Proces rozwojowy dla kadry menedżerskiej podnoszący efektywność biznesową i skuteczność zarządzania.",
+    "metric": "120 menedżerów · 6 edycji",
+    "isSample": true
+  },
+  {
+    "title": "Coachingowy Styl Zarządzania",
+    "body": "Proces rozwojowy i szkolenia dla kadry zarządzającej sprzedażą — wdrożenie coachingowego podejścia menedżerskiego poprzez szkolenia i coachingi grupowe.",
+    "metric": "kadra sprzedaży · 3 regiony",
+    "isSample": true
+  },
+  {
+    "title": "Komunikacja Kaskadowa Strategii",
+    "body": "Współprowadzenie strategicznego projektu wdrożenia i komunikacji nowych kierunków firmy — koordynacja kilkudziesięciu trenerów wewnętrznych.",
+    "metric": "kilkudziesięciu trenerów · 1 strategia",
+    "isSample": true
+  }
+]

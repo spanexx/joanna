@@ -1,0 +1,31 @@
+{
+  "name": "joanna-site",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Angular rebuild of joannaobrebska.pl — verification tooling lives in tools/",
+  "scripts": {
+    "postinstall": "npm --prefix web install",
+    "start": "npm --prefix web run start",
+    "dev": "npm --prefix web run start",
+    "build": "npm --prefix web run build",
+    "watch": "npm --prefix web run watch",
+    "test": "npm --prefix web run test",
+    "verify": "node tools/verify.js",
+    "parity": "node tools/parity.js",
+    "shoot": "node tools/shoot.js",
+    "slice": "node tools/slice.js",
+    "mobile": "node tools/mobile-check.js",
+    "check": "npm run test && npm run build",
+    "check:all": "npm run test && npm run build && npm run verify",
+    "format": "npm --prefix web run format",
+    "format:check": "npm --prefix web run format:check",
+    "lint": "npm run format:check",
+    "deploy:build": "npm run build && node tools/prepare-docs.js",
+    "preview": "node tools/serve-docs.js",
+    "deploy:check": "node tools/verify-docs.js",
+    "check:live": "node tools/check-live.js"
+  },
+  "devDependencies": {
+    "playwright": "^1.63.0"
+  }
+}

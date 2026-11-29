@@ -1,0 +1,26 @@
+[
+  {
+    "quote": "Rozmawialiśmy na początku o „liderskim zmęczeniu\" i zespół, który w końcu przestał ciągnąć za siebie. Po programie Joanna poprowadziła z nimi jedno spotkanie, które zmieniło sposób, w jaki rozmawiamy o priorytetach.",
+    "author": "Marta Kowalczyk",
+    "role": "Dyrektor Działu Operacyjnego",
+    "isPlaceholder": true,
+    "initials": "MK",
+    "photo": "clients/mk.jpg"
+  },
+  {
+    "quote": "Najbardziej doceniam to, że Joanna nie sprzedawała nam warsztatu. Zapytała, co w firmie nie działa, i na tej podstawie ułożyła program. Efekt był widoczny już w pierwszym kwartale po wdrożeniu.",
+    "author": "Piotr Nowak",
+    "role": "HR Business Partner, branża logistyczna",
+    "isPlaceholder": true,
+    "initials": "PN",
+    "photo": "clients/pn.jpg"
+  },
+  {
+    "quote": "Przyszłam z problemem: przejęłam zespół, którego nie znałam, po odejściu poprzedniej managerki. Warsztat z Extended DISC dał mi język, dzięki któremu pierwsze rozmowy z ludźmi nie poszły naokoło.",
+    "author": "Agnieszka Wójcik",
+    "role": "Menedżer Zespołu, SaaS",
+    "isPlaceholder": true,
+    "initials": "AW",
+    "photo": "clients/aw.jpg"
+  }
+]

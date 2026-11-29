@@ -1,0 +1,22 @@
+# Dependencies
+node_modules/
+
+# Angular build artifacts
+.angular/
+
+out-tsc/
+.vite/
+*.tsbuildinfo
+
+# Test output
+coverage/
+
+# Editors / OS
+.DS_Store
+Thumbs.db
+*.swp
+.idea/
+
+# Env
+.env
+.env.local
